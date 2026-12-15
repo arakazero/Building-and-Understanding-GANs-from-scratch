@@ -1,0 +1,115 @@
+{
+  "steps_per_model": 2500,
+  "n_per_model": 2000,
+  "radius": 0.22,
+  "runs": [
+    {
+      "seed": 17,
+      "prior": "normal",
+      "counts": [
+        176,
+        193,
+        50,
+        233,
+        213,
+        204,
+        178,
+        158
+      ],
+      "covered": 8,
+      "at_least_one_percent": 8,
+      "outside": 0.2975,
+      "total_variation": 0.2975
+    },
+    {
+      "seed": 17,
+      "prior": "mixture",
+      "counts": [
+        226,
+        245,
+        224,
+        228,
+        219,
+        234,
+        256,
+        233
+      ],
+      "covered": 8,
+      "at_least_one_percent": 8,
+      "outside": 0.0675,
+      "total_variation": 0.0705
+    },
+    {
+      "seed": 42,
+      "prior": "normal",
+      "counts": [
+        42,
+        253,
+        203,
+        247,
+        38,
+        223,
+        120,
+        170
+      ],
+      "covered": 8,
+      "at_least_one_percent": 8,
+      "outside": 0.352,
+      "total_variation": 0.3535
+    },
+    {
+      "seed": 42,
+      "prior": "mixture",
+      "counts": [
+        216,
+        261,
+        250,
+        243,
+        205,
+        263,
+        238,
+        246
+      ],
+      "covered": 8,
+      "at_least_one_percent": 8,
+      "outside": 0.039,
+      "total_variation": 0.051
+    },
+    {
+      "seed": 91,
+      "prior": "normal",
+      "counts": [
+        215,
+        100,
+        123,
+        266,
+        251,
+        54,
+        143,
+        186
+      ],
+      "covered": 8,
+      "at_least_one_percent": 8,
+      "outside": 0.331,
+      "total_variation": 0.3395
+    },
+    {
+      "seed": 91,
+      "prior": "mixture",
+      "counts": [
+        229,
+        234,
+        236,
+        207,
+        238,
+        223,
+        202,
+        228
+      ],
+      "covered": 8,
+      "at_least_one_percent": 8,
+      "outside": 0.1015,
+      "total_variation": 0.1015
+    }
+  ]
+}
